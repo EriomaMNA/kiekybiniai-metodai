@@ -4,10 +4,11 @@
 
 Neoficiali pagalbinė priemonė ruošiantis kiekybinių metodų egzaminui. Viskas lietuviškai.
 
-- **Pamokos** – 8 temos: pirma paaiškinimas su formule ir išspręstu pavyzdžiu, tada klausimai, bandymai su slankikliais ir egzamino tipo uždaviniai.
-- **Duomenys** – 12 užduočių su tikrais akcijų duomenimis ir Stata komandomis.
-- **Testas** – 127 klausimai su keturiais variantais ir 29 uždaviniai su sprendimais.
-- **Žinynas** – konspektas su formulėmis ir terminais.
+- **Pamokos** – po vieną kiekvienai temai: pirma paaiškinimas su formule ir išspręstu pavyzdžiu, tada klausimai ir bandymai su slankikliais. Mygtukas „Plačiau“ – gilesnis paaiškinimas, „Formulės“ – formulės, terminai ir tipinės klaidos.
+- **Uždaviniai** – pagal temas, su užuomina ir sprendimu žingsniais: dėstytojo rinkiniai, egzamino tipo ir CFA tipo uždaviniai.
+- **Testas** – klausimai su keturiais variantais ir paaiškinimais.
+- **Duomenys** – užduotys su tikrais akcijų duomenimis ir Stata komandomis.
+- **Žinynas** – konspektas su formulėmis, terminais ir tipinėmis klaidomis.
 
 Veikia naršyklėje – telefone ir kompiuteryje, nieko diegti nereikia. Tavo eiga saugoma tik tavo naršyklėje.
 

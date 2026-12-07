@@ -13,9 +13,12 @@
 html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 body{display:flex;flex-direction:column;height:100vh;height:100dvh;
   padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
-nav{display:flex;gap:4px;padding:6px 8px;border-bottom:1px solid var(--line);flex:0 0 auto;overflow-x:auto}
-nav button{flex:1 0 auto;min-width:0;padding:10px 10px;border:0;border-radius:10px;background:transparent;color:var(--muted);
+nav{display:flex;gap:2px;padding:6px 4px;border-bottom:1px solid var(--line);flex:0 0 auto;overflow-x:auto}
+nav button{flex:1 1 auto;min-width:0;padding:10px 6px;border:0;border-radius:10px;background:transparent;color:var(--muted);
   font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+/* penki skirtukai telpa 390 px pločio telefone be slinkimo */
+@media (max-width:440px){nav{gap:0;padding:6px 2px}nav button{padding:10px 4px;font-size:14px;letter-spacing:-.1px}}
+@media (max-width:360px){nav button{font-size:13px;padding:10px 3px}}
 nav button[aria-selected="true"]{background:var(--sel);color:var(--seltext)}
 nav button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 main{flex:1 1 auto;min-height:0;position:relative}
@@ -26,8 +29,9 @@ iframe[hidden]{display:none}
 <body>
 <nav role="tablist" aria-label="Kiekybiniai metodai">
   <button role="tab" id="t-pamokos" data-src="pamokos.html" aria-selected="true">Pamokos</button>
-  <button role="tab" id="t-duomenys" data-src="duomenys.html" aria-selected="false">Duomenys</button>
+  <button role="tab" id="t-uzdaviniai" data-src="uzdaviniai.html" aria-selected="false">Uždaviniai</button>
   <button role="tab" id="t-testas" data-src="testas.html" aria-selected="false">Testas</button>
+  <button role="tab" id="t-duomenys" data-src="duomenys.html" aria-selected="false">Duomenys</button>
   <button role="tab" id="t-zinynas" data-src="zinynas.html" aria-selected="false">Žinynas</button>
 </nav>
 <main id="langai"></main>
